@@ -99,19 +99,17 @@
     "orderNumber": "H00455944763",
     "items": [
       "Oakley Strike Shoes size 9",
-      "Oakley Strike Shoes size 10",
-      "Leash kit 3 pairs",
-      "Cleaning kit 2 pcs"
+      "Oakley Strike Shoes size 10"
     ],
     "orderLink": "https://www.oakley.com/en-us/guest/order/0de99e47-b067-4b6d-a42e-2099dc3f04f8",
-    "trackingLink": "https://track.shipveho.com/#/trackingId/5e98ce74ffbef9a09",
+    "trackingLink": "",
     "deliveryEta": "2026-12-16",
     "inTransit": true,
     "outForDelivery": false,
     "delivered": false,
     "claimed": false,
     "createdAt": "2026-12-14T12:14:16.191Z",
-    "updatedAt": "2026-12-16T07:23:17.808Z",
+    "updatedAt": "2026-12-16T07:30:41.287Z",
     "status": "ETA Available"
   }
 ]
