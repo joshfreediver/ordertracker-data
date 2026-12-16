@@ -78,15 +78,21 @@
     "id": "bcf4de8c-b3d0-4409-a033-5f3cf69cf518",
     "orderDate": "2026-12-04",
     "orderNumber": "H00455944763",
-    "items": "Pending - Oakley Strike Shoes 2 pairs\nIn transit - Leash kit 3 pairs\nCleaning kit 2 pcs\n\nhttps://www.oakley.com/en-us/guest/order/0de99e47-b067-4b6d-a42e-2099dc3f04f8",
-    "trackingNumber": "https://www.oakley.com/en-us/guest/order/0de99e47-b067-4b6d-a42e-2099dc3f04f8",
+    "items": [
+      "Oakley Strike Shoes size 9",
+      "Oakley Strike Shoes size 10",
+      "Leash kit 3 pairs",
+      "Cleaning kit 2 pcs"
+    ],
+    "orderLink": "https://www.oakley.com/en-us/guest/order/0de99e47-b067-4b6d-a42e-2099dc3f04f8",
     "trackingLink": "https://track.shipveho.com/#/trackingId/5e98ce74ffbef9a09",
     "deliveryEta": "2026-12-16",
     "inTransit": true,
+    "outForDelivery": false,
     "delivered": false,
     "claimed": false,
     "createdAt": "2026-12-14T12:14:16.191Z",
-    "updatedAt": "2026-12-14T12:23:49.857Z",
+    "updatedAt": "2026-12-16T07:23:17.808Z",
     "status": "ETA Available"
   }
 ]
