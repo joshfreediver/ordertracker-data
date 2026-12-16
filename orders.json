@@ -102,14 +102,14 @@
       "Oakley Strike Shoes size 10"
     ],
     "orderLink": "https://www.oakley.com/en-us/guest/order/0de99e47-b067-4b6d-a42e-2099dc3f04f8",
-    "trackingLink": "",
-    "deliveryEta": "2026-12-16",
+    "trackingLink": "https://www.ups.com/track?track=yes&trackNums=1Z5RR8940343207386&loc=en_US&requester=ST/trackdetails",
+    "deliveryEta": "2026-12-17",
     "inTransit": true,
     "outForDelivery": false,
     "delivered": false,
     "claimed": false,
     "createdAt": "2026-12-14T12:14:16.191Z",
-    "updatedAt": "2026-12-16T07:30:41.287Z",
+    "updatedAt": "2026-12-16T07:31:19.858Z",
     "status": "ETA Available"
   }
 ]
