@@ -22,15 +22,18 @@
     "id": "1ef687fd-34b6-4406-ac42-1a8e475925f8",
     "orderDate": "2026-12-12",
     "orderNumber": "H00456246344",
-    "items": "HSTN Mark",
-    "trackingNumber": "",
+    "items": [
+      "HSTN Mark"
+    ],
+    "orderLink": "https://www.oakley.com/en-us/guest/order/373f1f24-4a04-41ea-94cd-3aa023bacd15",
     "trackingLink": "https://www.oakley.com/en-us/guest/order/373f1f24-4a04-41ea-94cd-3aa023bacd15",
     "deliveryEta": "",
     "inTransit": false,
+    "outForDelivery": false,
     "delivered": false,
     "claimed": false,
     "createdAt": "2026-12-14T13:00:14.077Z",
-    "updatedAt": "2026-12-14T13:00:14.077Z",
+    "updatedAt": "2026-12-16T21:38:12.364Z",
     "status": "Shipped"
   },
   {
