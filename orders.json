@@ -3,7 +3,10 @@
     "id": "cbe4f1d1-64b5-4a40-9cf0-fc586f59d050",
     "orderDate": "2026-12-04",
     "orderNumber": "H00455944763",
-    "items": [],
+    "items": [
+      "Leash kit 3 pairs",
+      "Cleaning kit 2 pcs"
+    ],
     "orderLink": "",
     "trackingLink": "",
     "deliveryEta": "2026-12-16",
@@ -12,7 +15,7 @@
     "delivered": false,
     "claimed": false,
     "createdAt": "2026-12-16T07:26:42.636Z",
-    "updatedAt": "2026-12-16T07:26:42.636Z",
+    "updatedAt": "2026-12-16T07:27:39.859Z",
     "status": "ETA Available"
   },
   {
