@@ -55,24 +55,6 @@
     "status": "Delivered"
   },
   {
-    "id": "efb2861b-a4e9-4e1e-b9b0-d9fe6bbad53e",
-    "orderDate": "2026-12-07",
-    "orderNumber": "83604130",
-    "items": [
-      "Jeff83360509RAY-BAN META BLAYZER OPTICS - GEN 2​Frame: shiny havana"
-    ],
-    "orderLink": "",
-    "trackingLink": "https://www.dhl.com/us-en/home/tracking.html?submit=1&tracking-id=2581924833",
-    "deliveryEta": "2026-12-17",
-    "inTransit": true,
-    "outForDelivery": true,
-    "delivered": true,
-    "claimed": true,
-    "createdAt": "2026-12-14T12:47:32.738Z",
-    "updatedAt": "2026-12-17T01:20:19.817Z",
-    "status": "Delivered"
-  },
-  {
     "id": "65276fc4-305d-4af5-a425-d84571cc008f",
     "orderDate": "2026-12-07",
     "orderNumber": "83597860",
