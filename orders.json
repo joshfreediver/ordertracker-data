@@ -37,24 +37,6 @@
     "status": "Shipped"
   },
   {
-    "id": "ee77c7a0-bd90-4255-9cab-6e9e5f829a58",
-    "orderDate": "2026-12-07",
-    "orderNumber": "77805844",
-    "items": [
-      "JeffRAY-BAN META BLAYZER OPTICS - GEN 2​Frame: matte black2nd req"
-    ],
-    "orderLink": "",
-    "trackingLink": "https://www.dhl.com/us-en/home/tracking.html?submit=1&tracking-id=2581924763",
-    "deliveryEta": "2026-12-17",
-    "inTransit": true,
-    "outForDelivery": true,
-    "delivered": true,
-    "claimed": true,
-    "createdAt": "2026-12-14T12:51:33.218Z",
-    "updatedAt": "2026-12-17T01:20:55.303Z",
-    "status": "Delivered"
-  },
-  {
     "id": "65276fc4-305d-4af5-a425-d84571cc008f",
     "orderDate": "2026-12-07",
     "orderNumber": "83597860",
