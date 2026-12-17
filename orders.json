@@ -1,24 +1,5 @@
 [
   {
-    "id": "cbe4f1d1-64b5-4a40-9cf0-fc586f59d050",
-    "orderDate": "2026-12-04",
-    "orderNumber": "H00455944763",
-    "items": [
-      "Leash kit 3 pairs",
-      "Cleaning kit 2 pcs"
-    ],
-    "orderLink": "https://www.oakley.com/en-us/guest/order/0de99e47-b067-4b6d-a42e-2099dc3f04f8",
-    "trackingLink": "https://track.shipveho.com/#/trackingId/5e98ce74ffbef9a09",
-    "deliveryEta": "2026-12-16",
-    "inTransit": true,
-    "outForDelivery": true,
-    "delivered": true,
-    "claimed": true,
-    "createdAt": "2026-12-16T07:26:42.636Z",
-    "updatedAt": "2026-12-17T01:22:36.943Z",
-    "status": "Delivered"
-  },
-  {
     "id": "1ef687fd-34b6-4406-ac42-1a8e475925f8",
     "orderDate": "2026-12-12",
     "orderNumber": "H00456246344",
