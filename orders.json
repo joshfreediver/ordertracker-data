@@ -66,11 +66,11 @@
     "deliveryEta": "2026-12-17",
     "inTransit": true,
     "outForDelivery": true,
-    "delivered": false,
-    "claimed": false,
+    "delivered": true,
+    "claimed": true,
     "createdAt": "2026-12-14T12:47:32.738Z",
-    "updatedAt": "2026-12-16T21:37:14.839Z",
-    "status": "Out for Delivery"
+    "updatedAt": "2026-12-17T01:20:19.817Z",
+    "status": "Delivered"
   },
   {
     "id": "65276fc4-305d-4af5-a425-d84571cc008f",
