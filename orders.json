@@ -62,11 +62,11 @@
     "trackingLink": "https://www.ups.com/track?track=yes&trackNums=1Z5RR8940343207386&loc=en_US&requester=ST/trackdetails",
     "deliveryEta": "2026-12-17",
     "inTransit": true,
-    "outForDelivery": false,
+    "outForDelivery": true,
     "delivered": false,
     "claimed": false,
     "createdAt": "2026-12-14T12:14:16.191Z",
-    "updatedAt": "2026-12-16T07:31:19.858Z",
-    "status": "ETA Available"
+    "updatedAt": "2026-12-17T09:05:19.967Z",
+    "status": "Out for Delivery"
   }
 ]
