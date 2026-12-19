@@ -56,24 +56,6 @@
     "status": "Confirmed"
   },
   {
-    "id": "1ef687fd-34b6-4406-ac42-1a8e475925f8",
-    "orderDate": "2026-12-12",
-    "orderNumber": "H00456246344",
-    "items": [
-      "HSTN Mark"
-    ],
-    "orderLink": "https://www.oakley.com/en-us/guest/order/373f1f24-4a04-41ea-94cd-3aa023bacd15",
-    "trackingLink": "https://www.ups.com/track?tracknum=1Z9E37A61365320197&loc=en_US&requester=ST/trackdetails",
-    "deliveryEta": "2026-12-17",
-    "inTransit": true,
-    "outForDelivery": true,
-    "delivered": true,
-    "claimed": true,
-    "createdAt": "2026-12-14T13:00:14.077Z",
-    "updatedAt": "2026-12-17T18:49:26.624Z",
-    "status": "Delivered"
-  },
-  {
     "id": "65276fc4-305d-4af5-a425-d84571cc008f",
     "orderDate": "2026-12-07",
     "orderNumber": "83597860 - Karen",
