@@ -10,14 +10,14 @@
     ],
     "orderLink": "https://www.oakley.com/en-us/guest/order/86ade3b0-1b4e-4a29-acda-e17bbcdd305d",
     "trackingLink": "https://www.ups.com/track?track=yes&trackNums=1ZB8F7681317206759&loc=en_US&requester=ST/trackdetails",
-    "deliveryEta": "",
-    "inTransit": false,
+    "deliveryEta": "2026-12-21",
+    "inTransit": true,
     "outForDelivery": false,
     "delivered": false,
     "claimed": false,
     "createdAt": "2026-12-18T02:11:56.298Z",
-    "updatedAt": "2026-12-18T21:01:32.978Z",
-    "status": "Shipped"
+    "updatedAt": "2026-12-19T20:54:39.523Z",
+    "status": "ETA Available"
   },
   {
     "id": "a1890372-1aa4-47c2-85c7-f914a265c161",
