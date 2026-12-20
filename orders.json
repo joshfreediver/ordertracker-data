@@ -82,15 +82,15 @@
       "Replacement Marais RX Kambal"
     ],
     "orderLink": "https://www.oakley.com/en-us/guest/order/cb4f7384-d1c2-4f3b-bc3e-09057ccef8fc",
-    "trackingLink": "",
+    "trackingLink": "https://www.ups.com/track?track=yes&trackNums=1Z9E37A61365395009&loc=en_US&requester=ST/trackdetails",
     "deliveryEta": "",
-    "inTransit": false,
+    "inTransit": true,
     "outForDelivery": false,
     "delivered": false,
     "claimed": false,
     "createdAt": "2026-12-17T20:36:04.252Z",
-    "updatedAt": "2026-12-17T20:37:27.407Z",
-    "status": "Confirmed"
+    "updatedAt": "2026-12-20T23:36:54.756Z",
+    "status": "In Transit"
   },
   {
     "id": "65276fc4-305d-4af5-a425-d84571cc008f",
