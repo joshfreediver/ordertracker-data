@@ -86,15 +86,15 @@
       "Bowls Gore-Tex Shell Pant"
     ],
     "orderLink": "https://www.oakley.com/en-us/guest/order/fed3bddc-8abe-4dc5-bced-c1cfe901ea9c",
-    "trackingLink": "",
-    "deliveryEta": "",
-    "inTransit": false,
-    "outForDelivery": false,
+    "trackingLink": "https://www.ups.com/track?track=yes&trackNums=1Z5RR8941343293881&loc=en_US&requester=ST/trackdetails",
+    "deliveryEta": "2026-12-22",
+    "inTransit": true,
+    "outForDelivery": true,
     "delivered": false,
     "claimed": false,
     "createdAt": "2026-12-20T08:44:05.802Z",
-    "updatedAt": "2026-12-20T08:44:05.802Z",
-    "status": "Confirmed"
+    "updatedAt": "2026-12-22T14:58:20.346Z",
+    "status": "Out for Delivery"
   },
   {
     "id": "8dc245a5-102e-4269-8f02-da79644152ea",
