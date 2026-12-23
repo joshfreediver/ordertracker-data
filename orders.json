@@ -67,15 +67,15 @@
       "Sielo SQ"
     ],
     "orderLink": "https://www.oakley.com/en-us/guest/order/f00aa849-6eb8-4d83-acd3-20eaf077a304",
-    "trackingLink": "",
+    "trackingLink": "https://www.ups.com/track?track=yes&trackNums=1ZB8F7680317362439&loc=en_US&requester=ST/trackdetails",
     "deliveryEta": "",
     "inTransit": false,
     "outForDelivery": false,
     "delivered": false,
     "claimed": false,
     "createdAt": "2026-12-21T15:20:48.817Z",
-    "updatedAt": "2026-12-21T15:21:21.201Z",
-    "status": "Confirmed"
+    "updatedAt": "2026-12-23T01:26:14.345Z",
+    "status": "Shipped"
   },
   {
     "id": "6a0d9cbc-b265-4923-b1d2-f14824c25b8e",
