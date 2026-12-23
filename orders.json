@@ -91,7 +91,7 @@
     "inTransit": true,
     "outForDelivery": true,
     "delivered": true,
-    "claimed": false,
+    "claimed": true,
     "createdAt": "2026-12-20T08:44:05.802Z",
     "updatedAt": "2026-12-23T00:23:38.409Z",
     "status": "Delivered"
