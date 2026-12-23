@@ -78,25 +78,6 @@
     "status": "Shipped"
   },
   {
-    "id": "6a0d9cbc-b265-4923-b1d2-f14824c25b8e",
-    "orderDate": "2026-12-20",
-    "orderNumber": "H00456549111",
-    "items": [
-      "Bowls Gore-Tex Shell Jacket",
-      "Bowls Gore-Tex Shell Pant"
-    ],
-    "orderLink": "https://www.oakley.com/en-us/guest/order/fed3bddc-8abe-4dc5-bced-c1cfe901ea9c",
-    "trackingLink": "https://www.ups.com/track?track=yes&trackNums=1Z5RR8941343293881&loc=en_US&requester=ST/trackdetails",
-    "deliveryEta": "2026-12-22",
-    "inTransit": true,
-    "outForDelivery": true,
-    "delivered": true,
-    "claimed": true,
-    "createdAt": "2026-12-20T08:44:05.802Z",
-    "updatedAt": "2026-12-23T00:23:38.409Z",
-    "status": "Delivered"
-  },
-  {
     "id": "8dc245a5-102e-4269-8f02-da79644152ea",
     "orderDate": "2026-12-20",
     "orderNumber": "H00456536117 - Jong",
