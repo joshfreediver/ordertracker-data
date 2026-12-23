@@ -115,24 +115,6 @@
     "status": "Confirmed"
   },
   {
-    "id": "a1890372-1aa4-47c2-85c7-f914a265c161",
-    "orderDate": "2026-12-17",
-    "orderNumber": "H00456000739",
-    "items": [
-      "Rover Messenger Bag Color:  Aviator Green"
-    ],
-    "orderLink": "https://www.oakley.com/en-us/guest/order/5d3b25dc-b279-4ea1-aa25-700a4063af1e",
-    "trackingLink": "https://www.ups.com/track?track=yes&trackNums=1Z5RR8941343271314&loc=en_US&requester=ST/trackdetails",
-    "deliveryEta": "2026-12-21",
-    "inTransit": true,
-    "outForDelivery": true,
-    "delivered": true,
-    "claimed": true,
-    "createdAt": "2026-12-17T20:42:54.116Z",
-    "updatedAt": "2026-12-21T22:21:17.310Z",
-    "status": "Delivered"
-  },
-  {
     "id": "dd8fd534-6703-4140-b57e-4d9533a70bff",
     "orderDate": "2026-12-18",
     "orderNumber": "H00456240536",
