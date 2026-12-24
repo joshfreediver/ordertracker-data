@@ -96,24 +96,6 @@
     "status": "Confirmed"
   },
   {
-    "id": "65276fc4-305d-4af5-a425-d84571cc008f",
-    "orderDate": "2026-12-07",
-    "orderNumber": "83597860 - Karen",
-    "items": [
-      "Karen's RAY-BAN META (GEN 2) BLAYZER OPTICSFrame: shiny transparent blackLenses: progressive grey"
-    ],
-    "orderLink": "https://www.ray-ban.com/TrackOrdersView?email1=rder2790%2Brs05%40gmail.com&orderId=83597860&storeId=10151&langId=-1",
-    "trackingLink": "https://www.ups.com/track?tracknum=1Z2R03390313045865&loc=en_US&requester=ST/trackdetails",
-    "deliveryEta": "2026-12-22",
-    "inTransit": true,
-    "outForDelivery": true,
-    "delivered": true,
-    "claimed": true,
-    "createdAt": "2026-12-14T12:28:04.605Z",
-    "updatedAt": "2026-12-23T00:24:38.272Z",
-    "status": "Delivered"
-  },
-  {
     "id": "895520dc-8813-47bb-b453-a14035276ad6",
     "orderDate": "2026-12-07",
     "orderNumber": "H00456059357",
