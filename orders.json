@@ -41,25 +41,6 @@
     "status": "Confirmed"
   },
   {
-    "id": "4283d77c-334b-4cd6-af26-1ce3d5dc97de",
-    "orderDate": "2026-12-21",
-    "orderNumber": "H00456609510 - Jeff",
-    "items": [
-      "Oakley Meta HSTN Color: clear/transitions grey",
-      "Oakley Meta HSTN Color: clear/transitions grey"
-    ],
-    "orderLink": "https://www.oakley.com/en-us/guest/order/4e7fb390-2c36-488d-b0f7-d094f083ec6f",
-    "trackingLink": "",
-    "deliveryEta": "",
-    "inTransit": true,
-    "outForDelivery": true,
-    "delivered": true,
-    "claimed": true,
-    "createdAt": "2026-12-21T16:51:21.171Z",
-    "updatedAt": "2026-12-23T02:33:07.257Z",
-    "status": "Delivered"
-  },
-  {
     "id": "2446e6aa-c603-464d-a9ba-82b3b1a81a00",
     "orderDate": "2026-12-21",
     "orderNumber": "H00456609429 - Michelle",
