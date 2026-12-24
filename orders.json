@@ -3,8 +3,10 @@
     "id": "4e23674a-92f4-4f18-9107-2b02a3752d50",
     "orderDate": "2026-12-24",
     "orderNumber": "H00456657214",
-    "items": [],
-    "orderLink": "",
+    "items": [
+      "Mine Oakley Meta HSTN Clear Rx"
+    ],
+    "orderLink": "https://www.oakley.com/en-us/guest/order/48feb39a-6ea4-4b28-af97-de717bb071d2",
     "trackingLink": "",
     "trackingLinks": [],
     "deliveryEta": "",
@@ -13,7 +15,7 @@
     "delivered": false,
     "claimed": false,
     "createdAt": "2026-12-24T12:44:21.181Z",
-    "updatedAt": "2026-12-24T12:44:21.181Z",
+    "updatedAt": "2026-12-24T13:34:27.233Z",
     "status": "Confirmed"
   },
   {
