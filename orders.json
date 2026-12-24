@@ -55,14 +55,14 @@
     "trackingLinks": [
       "https://www.ups.com/track?tracknum=1ZB8F7680317361672&loc=en_US&requester=ST/trackdetails"
     ],
-    "deliveryEta": "",
-    "inTransit": false,
+    "deliveryEta": "2026-12-29",
+    "inTransit": true,
     "outForDelivery": false,
     "delivered": false,
     "claimed": false,
     "createdAt": "2026-12-22T07:07:21.444Z",
-    "updatedAt": "2026-12-24T02:31:35.913Z",
-    "status": "Shipped"
+    "updatedAt": "2026-12-24T12:16:47.491Z",
+    "status": "ETA Available"
   },
   {
     "id": "2446e6aa-c603-464d-a9ba-82b3b1a81a00",
