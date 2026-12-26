@@ -132,15 +132,21 @@
     "id": "895520dc-8813-47bb-b453-a14035276ad6",
     "orderDate": "2026-12-07",
     "orderNumber": "H00456059357",
-    "items": "Mine AI HSTN RX\n\nOakley Meta HSTN\nFit: Wide - High Bridge Fit\nSize: L  (133mm)\nColor:  PG OK OT",
-    "trackingNumber": "https://www.oakley.com/en-us/guest/order/095767a7-8dde-432b-986b-d708213f7a85",
+    "items": [
+      "Mine AI HSTN RXOakley Meta HSTNFit: Wide - High Bridge FitSize: L  (133mm)Color:  PG OK OT"
+    ],
+    "orderLink": "",
     "trackingLink": "https://www.dhl.com/us-en/home/tracking.html?tracking-id=2581907543",
-    "deliveryEta": "2026-12-16",
+    "trackingLinks": [
+      "https://www.dhl.com/us-en/home/tracking.html?tracking-id=2581907543"
+    ],
+    "deliveryEta": "",
     "inTransit": true,
+    "outForDelivery": false,
     "delivered": false,
     "claimed": false,
     "createdAt": "2026-12-14T12:18:38.117Z",
-    "updatedAt": "2026-12-14T12:19:13.399Z",
-    "status": "ETA Available"
+    "updatedAt": "2026-12-26T11:12:04.681Z",
+    "status": "In Transit"
   }
 ]
