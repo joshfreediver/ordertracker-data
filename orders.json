@@ -139,7 +139,8 @@
     "orderLink": "",
     "trackingLink": "https://www.dhl.com/us-en/home/tracking.html?tracking-id=2581907543",
     "trackingLinks": [
-      "https://www.dhl.com/us-en/home/tracking.html?tracking-id=2581907543"
+      "https://www.dhl.com/us-en/home/tracking.html?tracking-id=2581907543",
+      "https://www.dhl.com/us-en/home/tracking.html?tracking-id=2582065360"
     ],
     "deliveryEta": "",
     "inTransit": true,
@@ -147,7 +148,7 @@
     "delivered": false,
     "claimed": false,
     "createdAt": "2026-12-14T12:18:38.117Z",
-    "updatedAt": "2026-12-26T11:12:04.681Z",
+    "updatedAt": "2026-12-27T12:00:49.840Z",
     "status": "In Transit"
   }
 ]
