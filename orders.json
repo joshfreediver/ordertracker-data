@@ -31,14 +31,14 @@
       "https://www.dhl.com/us-en/home/tracking.html",
       "https://www.dhl.com/us-en/home/tracking.html?tracking-id=2582065360"
     ],
-    "deliveryEta": "",
+    "deliveryEta": "2026-12-29",
     "inTransit": true,
-    "outForDelivery": false,
+    "outForDelivery": true,
     "delivered": false,
     "claimed": false,
     "createdAt": "2026-12-24T04:32:12.586Z",
-    "updatedAt": "2026-12-27T11:59:59.747Z",
-    "status": "In Transit"
+    "updatedAt": "2026-12-28T16:48:45.669Z",
+    "status": "Out for Delivery"
   },
   {
     "id": "7197c7d1-7b11-46da-aa31-c6e7cbd86ee5",
