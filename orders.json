@@ -19,28 +19,6 @@
     "status": "Confirmed"
   },
   {
-    "id": "86b40e1f-87ea-4acd-9cfe-4c9d6cc12fa4",
-    "orderDate": "2026-12-23",
-    "orderNumber": "H00456059357 rpl",
-    "items": [
-      "Mine AI HSTN RX Oakley Meta HSTN Fit: Wide - High Bridge Fit Size: L  (133mm) Color:  PG OK OT"
-    ],
-    "orderLink": "https://www.oakley.com/en-us/guest/order/095767a7-8dde-432b-986b-d708213f7a85",
-    "trackingLink": "https://www.dhl.com/us-en/home/tracking.html",
-    "trackingLinks": [
-      "https://www.dhl.com/us-en/home/tracking.html",
-      "https://www.dhl.com/us-en/home/tracking.html?tracking-id=2582065360"
-    ],
-    "deliveryEta": "2026-12-28",
-    "inTransit": true,
-    "outForDelivery": true,
-    "delivered": true,
-    "claimed": true,
-    "createdAt": "2026-12-24T04:32:12.586Z",
-    "updatedAt": "2026-12-29T00:40:59.743Z",
-    "status": "Delivered"
-  },
-  {
     "id": "7197c7d1-7b11-46da-aa31-c6e7cbd86ee5",
     "orderDate": "2026-12-22",
     "orderNumber": "84019875 - Obeng",
