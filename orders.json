@@ -56,11 +56,11 @@
     ],
     "deliveryEta": "",
     "inTransit": true,
-    "outForDelivery": false,
-    "delivered": false,
+    "outForDelivery": true,
+    "delivered": true,
     "claimed": false,
     "createdAt": "2026-12-14T12:18:38.117Z",
-    "updatedAt": "2026-12-27T12:00:49.840Z",
-    "status": "In Transit"
+    "updatedAt": "2026-12-30T00:45:34.490Z",
+    "status": "Delivered"
   }
 ]
