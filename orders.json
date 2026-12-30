@@ -34,12 +34,12 @@
     ],
     "deliveryEta": "2026-12-29",
     "inTransit": true,
-    "outForDelivery": false,
-    "delivered": false,
+    "outForDelivery": true,
+    "delivered": true,
     "claimed": false,
     "createdAt": "2026-12-22T07:07:21.444Z",
-    "updatedAt": "2026-12-24T12:16:47.491Z",
-    "status": "ETA Available"
+    "updatedAt": "2026-12-30T00:45:19.746Z",
+    "status": "Delivered"
   },
   {
     "id": "895520dc-8813-47bb-b453-a14035276ad6",
