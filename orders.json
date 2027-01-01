@@ -19,29 +19,6 @@
     "status": "Confirmed"
   },
   {
-    "id": "7197c7d1-7b11-46da-aa31-c6e7cbd86ee5",
-    "orderDate": "2026-12-22",
-    "orderNumber": "84019875 - Obeng",
-    "items": [
-      "RAY-BAN META (GEN 2) HEADLINER Frame: shiny black Lenses: graphite green transitions®",
-      "RAY-BAN META (GEN 2) HEADLINER Frame: matte peach Lenses: clear/grey transitions®",
-      "RAY-BAN META (GEN 2) HEADLINER Frame: shiny black Lenses: graphite green transitions®"
-    ],
-    "orderLink": "https://www.ray-ban.com/TrackOrdersView?email1=rder2790%2Bce04%40gmail.com&orderId=84019875&storeId=10151&langId=-1",
-    "trackingLink": "https://www.ups.com/track?tracknum=1ZB8F7680317361672&loc=en_US&requester=ST/trackdetails",
-    "trackingLinks": [
-      "https://www.ups.com/track?tracknum=1ZB8F7680317361672&loc=en_US&requester=ST/trackdetails"
-    ],
-    "deliveryEta": "2026-12-29",
-    "inTransit": true,
-    "outForDelivery": true,
-    "delivered": true,
-    "claimed": true,
-    "createdAt": "2026-12-22T07:07:21.444Z",
-    "updatedAt": "2026-12-30T00:45:19.746Z",
-    "status": "Delivered"
-  },
-  {
     "id": "895520dc-8813-47bb-b453-a14035276ad6",
     "orderDate": "2026-12-07",
     "orderNumber": "H00456059357",
