@@ -2,11 +2,12 @@
   {
     "id": "7e1d6383-5054-46c3-b0c9-17b4df25457f",
     "orderDate": "2027-01-01",
-    "orderNumber": "H00456609510",
+    "orderNumber": "H00456609510 - Jeff RPL",
     "items": [
-      "Oakley Meta HSTN Clear"
+      "RPL Oakley Meta HSTN Color: clear/transitions grey",
+      "RPL Oakley Meta HSTN Color: clear/transitions grey"
     ],
-    "orderLink": "",
+    "orderLink": "https://www.oakley.com/en-us/guest/order/4e7fb390-2c36-488d-b0f7-d094f083ec6f",
     "trackingLink": "",
     "trackingLinks": [],
     "deliveryEta": "",
@@ -15,7 +16,7 @@
     "delivered": false,
     "claimed": false,
     "createdAt": "2027-01-01T14:17:08.615Z",
-    "updatedAt": "2027-01-01T14:19:13.573Z",
+    "updatedAt": "2027-01-01T14:20:44.896Z",
     "status": "Confirmed"
   }
 ]
