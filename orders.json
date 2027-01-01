@@ -3,7 +3,9 @@
     "id": "524f7d9d-3d3c-47a3-88cb-de3fbabcb712",
     "orderDate": "2027-01-01",
     "orderNumber": "H00456938065",
-    "items": [],
+    "items": [
+      "Oakley Meta HSTN Color: clear/transitions grey"
+    ],
     "orderLink": "",
     "trackingLink": "",
     "trackingLinks": [],
@@ -13,7 +15,7 @@
     "delivered": false,
     "claimed": false,
     "createdAt": "2027-01-01T14:33:28.660Z",
-    "updatedAt": "2027-01-01T14:33:28.660Z",
+    "updatedAt": "2027-01-01T14:33:47.640Z",
     "status": "Confirmed"
   },
   {
