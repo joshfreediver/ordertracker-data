@@ -11,7 +11,7 @@
     "inTransit": false,
     "outForDelivery": false,
     "delivered": false,
-    "claimed": false,
+    "claimed": true,
     "createdAt": "2027-01-01T14:17:08.615Z",
     "updatedAt": "2027-01-01T14:17:08.615Z",
     "status": "Confirmed"
